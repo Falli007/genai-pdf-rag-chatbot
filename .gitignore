@@ -1,0 +1,66 @@
+# ------------------------------
+# Python & Environment Files
+# ------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.egg-info/
+.env
+venv/
+env/
+.ds_store
+.DS_Store
+.ipynb_checkpoints/
+
+# ------------------------------
+# IDE / Editor Settings
+# ------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ------------------------------
+# OS Specific Files
+# ------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ------------------------------
+# FAISS & Embeddings Cache
+# ------------------------------
+/faiss/index.faiss
+/faiss/index.pkl
+/faiss/index_metadata.json
+
+# ------------------------------
+# Logs / Outputs
+# ------------------------------
+*.log
+logs/
+*.tmp
+
+# ------------------------------
+# Jupyter Notebooks Checkpoints
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# Build / Distribution
+# ------------------------------
+build/
+dist/
+*.spec
+*.egg
+*.egg-info/
+
+# ------------------------------
+# Flask Cache
+# ------------------------------
+instance/
+*.sqlite
+*.db

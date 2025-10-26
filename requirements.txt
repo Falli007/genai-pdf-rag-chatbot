@@ -1,0 +1,29 @@
+# ==========================================
+# Project: Intelligent PDF Q&A Chatbot
+# Author: Fred 
+# Python Version: 3.9.x
+# ==========================================
+
+# Web Framework
+flask==3.0.3
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# LangChain Core & Integrations
+langchain==0.1.16
+langchain-openai==0.0.8
+langchain-community==0.0.9
+
+# OpenAI SDK
+openai==1.51.0
+
+# Vector Database (Semantic Search)
+faiss-cpu==1.8.0
+
+# PDF & Document Processing
+pypdf==4.2.0
+python-docx==1.1.2
+
+# Networking
+requests==2.32.3
